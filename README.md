@@ -1,21 +1,16 @@
-<div align="center">
+<p align="center">
+  <img src="./banner.svg" alt="Hicham Maaroufi — Systems & Network Engineer" width="100%">
+</p>
 
-<h1>👋 Ciao, sono Hicham</h1>
-
-<h3>Systems & Network Engineer</h3>
-
-<p>
-🛡️ <b>Security</b> &nbsp;·&nbsp; 🌐 <b>Network</b> &nbsp;·&nbsp; ⚙️ <b>Automation</b> &nbsp;·&nbsp; 🖥️ <b>Systems</b> &nbsp;·&nbsp; ☁️ <b>Virtualization & Cloud</b> &nbsp;·&nbsp; 📈 <b>Monitoring</b>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,redhat,ubuntu,windows,docker,aws,nginx,python,bash,powershell&perline=10" alt="Stack">
 </p>
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=linux,redhat,ubuntu,windows,docker,aws,nginx,python,bash,powershell&perline=10" alt="Stack" />
+<h3 align="center">📌 Progetti in evidenza</h3>
 
-<br><br>
-
-<h3>📌 Progetti in evidenza</h3>
-
+<div align="center">
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -42,9 +37,8 @@
 </td>
 </tr>
 </table>
+</div>
 
 <br>
 
-<sub>🗣️ Italiano · English · Français · العربية</sub>
-
-</div>
+<p align="center"><sub>🗣️ Italiano · English · Français · العربية</sub></p>
