@@ -1,41 +1,50 @@
-# 👋 Ciao, sono Hicham
+<div align="center">
 
-**Security · Network · Automation · Systems Engineering**
+<h1>👋 Ciao, sono Hicham</h1>
 
-Systems & Network Engineer con esperienza su infrastrutture **Windows** e **Linux**, reti **Cisco**, virtualizzazione e sicurezza perimetrale. Automatizzo il lavoro ripetitivo con **Python**, **Bash** e **PowerShell**.
+<h3>Systems & Network Engineer</h3>
 
----
+<p>
+🛡️ <b>Security</b> &nbsp;·&nbsp; 🌐 <b>Network</b> &nbsp;·&nbsp; ⚙️ <b>Automation</b> &nbsp;·&nbsp; 🖥️ <b>Systems</b> &nbsp;·&nbsp; ☁️ <b>Virtualization & Cloud</b> &nbsp;·&nbsp; 📈 <b>Monitoring</b>
+</p>
 
-### 🎯 Aree di lavoro
+<br>
 
-- 🛡️ **Security**
-- 🌐 **Network**
-- ⚙️ **Automation**
-- 🖥️ **Systems**
-- ☁️ **Virtualization & Cloud**
-- 📈 **Monitoring**
+<img src="https://skillicons.dev/icons?i=linux,redhat,ubuntu,windows,docker,aws,nginx,python,bash,powershell&perline=10" alt="Stack" />
 
-### 🧰 Stack
+<br><br>
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Red Hat](https://img.shields.io/badge/Red%20Hat-EE0000?style=flat-square&logo=redhat&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+<h3>📌 Progetti in evidenza</h3>
 
-### 📌 Progetti in evidenza
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/git-mng/ad-nesting-map"><b>⭐ ad-nesting-map</b></a><br>
+<sub>Report HTML offline dell'annidamento dei gruppi Active Directory: membri effettivi, mappa visuale, admin "nascosti".</sub><br><br>
+<code>PowerShell</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/git-mng/python_Netmiko_Automate_Network"><b>python_Netmiko_Automate_Network</b></a><br>
+<sub>Automazione di dispositivi di rete via SSH con Netmiko.</sub><br><br>
+<code>Python</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/git-mng/Python-Naplam-Automate-Network"><b>Python-Naplam-Automate-Network</b></a><br>
+<sub>Gestione di switch Cisco con NAPALM.</sub><br><br>
+<code>Python</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/git-mng/bloc-note--android-Kotlin-firebase"><b>bloc-note--android-Kotlin-firebase</b></a><br>
+<sub>App di note: aggiungi, modifica, elimina, con Firebase.</sub><br><br>
+<code>Kotlin</code>
+</td>
+</tr>
+</table>
 
-- ⭐ **[ad-nesting-map](https://github.com/git-mng/ad-nesting-map)** — Trasforma l'annidamento dei gruppi di Active Directory in un report HTML offline: membri effettivi, mappa visuale, account admin "nascosti" tramite nesting, export CSV *(PowerShell)*
-- **[python_Netmiko_Automate_Network](https://github.com/git-mng/python_Netmiko_Automate_Network)** — Automazione di dispositivi di rete via SSH con Netmiko *(Python)*
-- **[Python-Naplam-Automate-Network](https://github.com/git-mng/Python-Naplam-Automate-Network)** — Gestione di switch Cisco con NAPALM *(Python)*
-- **[bloc-note--android-Kotlin-firebase](https://github.com/git-mng/bloc-note--android-Kotlin-firebase)** — App di note: aggiungi, modifica, elimina, con Firebase *(Kotlin)*
+<br>
 
-### 🗣️ Lingue
+<sub>🗣️ Italiano · English · Français · العربية</sub>
 
-Italiano · English · Français · العربية
+</div>
