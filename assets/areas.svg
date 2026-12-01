@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#11243a"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".03"/></pattern>
+    <style>
+      .n{font:600 17px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#e2e8f0}
+      .hl{opacity:0;animation:h 3.6s ease-in-out infinite}
+      @keyframes h{0%,100%{opacity:0}15%{opacity:1}35%{opacity:0}}
+    </style>
+  </defs>
+  <rect width="1200" height="170" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="170" rx="18" fill="url(#g)"/>
+  <rect x=".5" y=".5" width="1199" height="169" rx="18" fill="none" stroke="#38bdf8" stroke-opacity=".2"/>
+  <g transform="translate(30.0 25)">
+    <rect width="176" height="120" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#38bdf8" stroke-opacity=".22"/>
+    <rect class="hl" style="animation-delay:0.0s" width="176" height="120" rx="14" fill="none" stroke="url(#ac)" stroke-width="2"/>
+    <g transform="translate(64.0 18)" fill="none" stroke="url(#ac)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l14 5v10c0 9-6 15-14 19C16 36 10 30 10 21V11z"/><path d="M18 23l4 4 8-8"/></g>
+    <text x="88.0" y="98" text-anchor="middle" class="n">Security</text>
+  </g>
+  <g transform="translate(222.8 25)">
+    <rect width="176" height="120" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#38bdf8" stroke-opacity=".22"/>
+    <rect class="hl" style="animation-delay:0.6s" width="176" height="120" rx="14" fill="none" stroke="url(#ac)" stroke-width="2"/>
+    <g transform="translate(64.0 18)" fill="none" stroke="url(#ac)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="23" r="16"/><path d="M8 23h32M24 7c5 5 7 10 7 16s-2 11-7 16c-5-5-7-10-7-16s2-11 7-16z"/></g>
+    <text x="88.0" y="98" text-anchor="middle" class="n">Network</text>
+  </g>
+  <g transform="translate(415.6 25)">
+    <rect width="176" height="120" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#38bdf8" stroke-opacity=".22"/>
+    <rect class="hl" style="animation-delay:1.2s" width="176" height="120" rx="14" fill="none" stroke="url(#ac)" stroke-width="2"/>
+    <g transform="translate(64.0 18)" fill="none" stroke="url(#ac)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="23" r="6"/><path d="M24 7v5M24 34v5M8 23h5M35 23h5M12.7 11.7l3.5 3.5M31.8 30.8l3.5 3.5M12.7 34.3l3.5-3.5M31.8 15.2l3.5-3.5"/></g>
+    <text x="88.0" y="98" text-anchor="middle" class="n">Automation</text>
+  </g>
+  <g transform="translate(608.4 25)">
+    <rect width="176" height="120" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#38bdf8" stroke-opacity=".22"/>
+    <rect class="hl" style="animation-delay:1.8s" width="176" height="120" rx="14" fill="none" stroke="url(#ac)" stroke-width="2"/>
+    <g transform="translate(64.0 18)" fill="none" stroke="url(#ac)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="8" width="28" height="12" rx="3"/><rect x="10" y="26" width="28" height="12" rx="3"/><path d="M16 14h.01M16 32h.01M22 14h10M22 32h10"/></g>
+    <text x="88.0" y="98" text-anchor="middle" class="n">Systems</text>
+  </g>
+  <g transform="translate(801.2 25)">
+    <rect width="176" height="120" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#38bdf8" stroke-opacity=".22"/>
+    <rect class="hl" style="animation-delay:2.4s" width="176" height="120" rx="14" fill="none" stroke="url(#ac)" stroke-width="2"/>
+    <g transform="translate(64.0 18)" fill="none" stroke="url(#ac)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 34h19a8 8 0 0 0 0-16 11 11 0 0 0-21 3 7 7 0 0 0 2 13z"/></g>
+    <text x="88.0" y="98" text-anchor="middle" class="n">Virtualization</text>
+  </g>
+  <g transform="translate(994.0 25)">
+    <rect width="176" height="120" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#38bdf8" stroke-opacity=".22"/>
+    <rect class="hl" style="animation-delay:3.0s" width="176" height="120" rx="14" fill="none" stroke="url(#ac)" stroke-width="2"/>
+    <g transform="translate(64.0 18)" fill="none" stroke="url(#ac)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 38h32"/><path d="M10 30l8-8 6 5 12-13"/><path d="M30 14h6v6"/></g>
+    <text x="88.0" y="98" text-anchor="middle" class="n">Monitoring</text>
+  </g>
+</svg>
