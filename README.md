@@ -8,14 +8,12 @@ Systems & Network Engineer con esperienza su infrastrutture **Windows** e **Linu
 
 ### 🎯 Aree di lavoro
 
-| | Area | Competenze |
-|---|---|---|
-| 🛡️ | **Security** | Sophos Firewall · CrowdSec · SELinux · iptables · ACL · Audit account privilegiati AD |
-| 🌐 | **Network** | Cisco · VLAN · LACP · OSPF · NAT · DHCP · Cisco UCM · Troubleshooting L1/L2 |
-| ⚙️ | **Automation** | Python · Bash · PowerShell · Netmiko · NAPALM · Kickstart · Crontab |
-| 🖥️ | **Systems** | Windows Server (AD, GPO, DNS, DHCP) · RHEL · Rocky · CentOS · Ubuntu · Apache · Nginx · Tomcat · WildFly |
-| ☁️ | **Virtualization & Cloud** | VMware vSphere/ESXi · Proxmox VE · Hyper-V · Parallels RAS · Docker · Vagrant · AWS |
-| 📈 | **Monitoring** | Uptime Kuma |
+- 🛡️ **Security**
+- 🌐 **Network**
+- ⚙️ **Automation**
+- 🖥️ **Systems**
+- ☁️ **Virtualization & Cloud**
+- 📈 **Monitoring**
 
 ### 🧰 Stack
 
