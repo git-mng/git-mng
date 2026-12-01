@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#11243a"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".9"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#fff" stroke-opacity=".03"/></pattern>
+    <clipPath id="c"><rect width="600" height="200" rx="16"/></clipPath>
+    <style>
+      .t{font:700 24px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#f1f5f9}
+      .d{font:400 15px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#94a3b8}
+      .m{font:600 12px 'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace;fill:#22d3ee;letter-spacing:1.5px}
+      .l{font:600 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#cbd5e1}
+      .scan{animation:s 4s ease-in-out infinite}
+      @keyframes s{0%{transform:translateX(-300px)}100%{transform:translateX(600px)}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="200" fill="url(#bg)"/>
+    <rect width="600" height="200" fill="url(#g)"/>
+    <rect class="scan" y="0" width="300" height="2" fill="url(#sh)"/>
+  </g>
+  <rect x=".5" y=".5" width="599" height="199" rx="16" fill="none" stroke="#38bdf8" stroke-opacity=".25"/>
+  <text x="32" y="44" class="m">REPOSITORY</text>
+  
+  <text x="32" y="76" class="t">NAPALM Cisco Automation</text>
+  <text x="32" y="104" class="d">Gestione e configurazione di switch Cisco</text><text x="32" y="128" class="d">con Python e NAPALM.</text>
+  <circle cx="38" cy="170" r="6" fill="#3572A5"/>
+  <text x="52" y="175" class="l">Python</text>
+  <g transform="translate(548 160)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+    <path d="M2 10h14M10 4l6 6-6 6"/>
+  </g>
+</svg>
