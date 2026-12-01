@@ -31,10 +31,6 @@ Systems & Network Engineer con esperienza su infrastrutture **Windows** e **Linu
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
 
-### 🎓 Formazione
-
-CompTIA Security+ e PenTest+ · Red Hat (percorso RHCA) · Windows Server (AD, GPO, DHCP, DNS, Hyper-V, backup e disaster recovery)
-
 ### 📌 Progetti in evidenza
 
 - ⭐ **[ad-nesting-map](https://github.com/git-mng/ad-nesting-map)** — Trasforma l'annidamento dei gruppi di Active Directory in un report HTML offline: membri effettivi, mappa visuale, account admin "nascosti" tramite nesting, export CSV *(PowerShell)*
