@@ -1,16 +1,19 @@
 # 👋 Ciao, sono Hicham
 
-Automatizzo la configurazione e la gestione di apparati di rete **Cisco** con **Python**, sviluppo app **Android** in **Kotlin** e scrivo strumenti **PowerShell** per l'analisi di **Active Directory**.
+**Security · Network · Automation · Systems Engineering**
+
+Automatizzo la gestione di reti **Cisco** con **Python**, analizzo la sicurezza di **Active Directory** con **PowerShell** e creo strumenti per rendere i sistemi più semplici da controllare.
 
 ---
 
-### 🎯 Su cosa lavoro
+### 🎯 Aree di lavoro
 
 | | Area | Strumenti |
 |---|---|---|
-| 🌐 | **Network Automation** | Python · Netmiko · NAPALM · Telnet · Cisco |
-| 📱 | **Android** | Kotlin · Java · Firebase |
-| 🛡️ | **Sysadmin & Security** | PowerShell · Active Directory · Fernet |
+| 🛡️ | **Security** | Audit account privilegiati AD · Crittografia (Fernet) |
+| 🌐 | **Network** | Cisco · SSH · Telnet |
+| ⚙️ | **Automation** | Python · Netmiko · NAPALM · PowerShell |
+| 🖥️ | **Systems Engineering** | Active Directory · PowerShell · RSAT |
 
 ### 🧰 Stack
 
