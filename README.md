@@ -11,7 +11,7 @@ Systems & Network Engineer con esperienza su infrastrutture **Windows** e **Linu
 | | Area | Competenze |
 |---|---|---|
 | 🛡️ | **Security** | Sophos Firewall · CrowdSec · SELinux · iptables · ACL · Audit account privilegiati AD |
-| 🌐 | **Network** | Cisco (CCNA) · VLAN · LACP · OSPF · NAT · DHCP · Cisco UCM · Troubleshooting L1/L2 |
+| 🌐 | **Network** | Cisco · VLAN · LACP · OSPF · NAT · DHCP · Cisco UCM · Troubleshooting L1/L2 |
 | ⚙️ | **Automation** | Python · Bash · PowerShell · Netmiko · NAPALM · Kickstart · Crontab |
 | 🖥️ | **Systems** | Windows Server (AD, GPO, DNS, DHCP) · RHEL · Rocky · CentOS · Ubuntu · Apache · Nginx · Tomcat · WildFly |
 | ☁️ | **Virtualization & Cloud** | VMware vSphere/ESXi · Proxmox VE · Hyper-V · Parallels RAS · Docker · Vagrant · AWS |
@@ -31,13 +31,9 @@ Systems & Network Engineer con esperienza su infrastrutture **Windows** e **Linu
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
 
-### 🎓 Certificazioni
+### 🎓 Formazione
 
-- **Cisco CCNA 200-301** — valida fino a febbraio 2029
-- **Parallels RAS Technical Professional**
-- **AWS Certified Solutions Architect – Associate** — *in preparazione*
-
-Formazione: CompTIA Security+ e PenTest+ · Red Hat (percorso RHCA) · Windows Server (AD, GPO, DHCP, DNS, Hyper-V, backup e disaster recovery)
+CompTIA Security+ e PenTest+ · Red Hat (percorso RHCA) · Windows Server (AD, GPO, DHCP, DNS, Hyper-V, backup e disaster recovery)
 
 ### 📌 Progetti in evidenza
 
